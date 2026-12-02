@@ -1,3 +1,5 @@
+Available for firmware security audits & custom C11/GPU inference contracts — jamesmarcusanderson@protonmail.com
+
 # James Anderson
 Houston, TX
 
